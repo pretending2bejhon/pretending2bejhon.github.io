@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jhonalbert Alvarez · CV</title>
-<meta name="description" content="CV · Jhonalbert Alvarez. Forward Deployed Engineer · B2B outbound · RevOps · AI systems.">
+<meta name="description" content="CV · Jhonalbert Alvarez. Forward Deployed Engineer · AI agents · TypeScript and Python · customer-facing delivery.">
 <style>
   /* CV — same identity system as the portfolio site, translated to paper.
      Light ground (this IS the print artifact), violet signal, mono metadata voice,
@@ -123,7 +123,7 @@
 <body>
   <main class="sheet">
     <header>
-      <p class="role-line">Forward Deployed Engineer · B2B Outbound · RevOps · AI Systems</p>
+      <p class="role-line">Forward Deployed Engineer · AI Agents · TypeScript &amp; Python · Customer-Facing Delivery</p>
       <div class="lockup">
         <h1>Jhonalbert Alvarez</h1>
         <svg class="reticle" viewBox="0 0 40 40" aria-hidden="true">
@@ -133,7 +133,7 @@
           <circle cx="20" cy="20" r="2.2" fill="#5b3fae"></circle>
         </svg>
       </div>
-      <p class="tagline">I build the revenue systems I sell.</p>
+      <p class="tagline">I scope it with the customer, build it inside their stack, and stay until it runs.</p>
       <!-- Source of "open to relocation": Jhon's own message to a recruiter, LinkedIn, 2026-11-05 ("yes, i would be willing to relocate with no issues"). -->
       <p class="contact-line mono">+57 314 207 5466 · <a href="mailto:jhonalbert926@gmail.com">jhonalbert926@gmail.com</a> · <a href="https://www.linkedin.com/in/jhonalbert-alvarez/">linkedin.com/in/jhonalbert-alvarez</a> · <a href="https://github.com/pretending2bejhon">github.com/pretending2bejhon</a> · <a href="https://jhonalbert.com/">jhonalbert.com</a> · Colombia, open to relocation, remote on EU &amp; US hours</p>
       <hr class="head-rule">
@@ -141,8 +141,8 @@
 
     <section aria-label="Profile">
       <h2>Profile</h2>
-      <!-- Source of 78 against 55 on 498 questions: public at github.com/pretending2bejhon/ulpia, 2026-08. Source of the 140 stores: the Frakkr engagement's discovery notes, 2026-07. Source of 1,751,328: the company spine's row count, 2026-08. "Built and delivered": Jhon said 2026-11-06. -->
-      <p class="summary">Forward deployed engineer and co-founder. Since January 2026 I have scoped problems with the people who run them and built the systems that fix them, inside their stack: an AI enablement engagement with a 140-store pharmacy retailer, an agent in daily production, a memory system that beats RAG 78 to 55 on 498 questions, and a data API over 1.75 million Colombian companies, built and delivered to two sellers. Before I build, I sell: research-first outbound that gets buyers to book the meeting themselves.</p>
+      <!-- Source of 78 against 55 on 498 questions: public at github.com/pretending2bejhon/ulpia, 2026-08. Source of 1,751,328: the company spine's row count, 2026-08. "Built and delivered": Jhon said 2026-11-06. Taquilla at the live event: code/taquilla build/GATES.md, JHON-PREVIEW 4b61d74c line, 2026-11-30. Zoro ran daily: installed live 2026-10-08, frozen 2026-11-20 (10-memory/working/2026-11-20_zoro-v1-frozen__decision.md). Third-party APIs: the stack lines of the bullets below. -->
+      <p class="summary">Forward deployed engineer. I sit with the people who have the problem, build the fix inside their tools, and stay until it works. In 2026 I built and shipped a QR ticketing app that ran a live event, an AI agent that ran every day for six weeks, a memory system that beats RAG 78 to 55 on a 498-question benchmark, and a data API covering 1.75 million Colombian companies. Hands-on experience building and integrating third-party APIs: Slack, Gmail, Google Calendar, Telegram, Supabase and Anthropic. I come from sales, so I find the real problem before I write code.</p>
     </section>
 
     <section aria-label="Experience">
@@ -150,27 +150,31 @@
 
       <article class="job">
         <div class="job-head">
-          <h3>Forward Deployed Engineer · <span class="org">Independent</span></h3>
+          <h3>Forward Deployed Engineer · <span class="org">Freelance</span></h3>
           <span class="job-meta mono">Colombia, remote &nbsp;|&nbsp; Aug 2026 – present</span>
         </div>
         <!-- Source of "small and mid-size businesses": Jhon's own message to a recruiter, LinkedIn, 2026-11-06 ("working as a freelancer for a few SMB"). -->
-        <p class="job-intro">Freelance for small and mid-size businesses, one operation at a time: scope the problem with the people who have it, build in their stack, keep it running.</p>
+        <p class="job-intro">Software and AI agents for small and mid-size businesses, one client at a time, from the first call to the system running.</p>
         <ul>
-          <!-- Source: code/zoro/README.md (v1.0 shipped 2026-10-07, installed live since 2026-10-08); stack code/zoro/pyproject.toml; 96 requirements, 92 pass: the Zoro v1 build record, cited in 10-memory/working/2026-11-05_portfolio-v10-change-spec__plan.md. -->
-          <li><b>Zoro</b>, an operations agent in daily use since Oct 2026 · Claude Agent SDK, Python, Slack Bolt, Google APIs. Every morning it posts the state of email, calendar, LinkedIn and tasks to Slack, and every outward action waits for a tap. 96 requirements with acceptance tests; 92 pass.</li>
+          <!-- Source: the ticketing repo's README (stack, the fifty simultaneous check-ins of gate E2, 687 tests = 339 Vitest + 348 Playwright at v1) and its build/GATES.md line of 2026-11-30 (ran the event night of 2026-11-28: tickets sold online and at the door, scanned at the door). -->
+          <li><b>QR ticketing for a live event</b> (Nov 2026). Built the web app an event collective used to sell tickets online and at the door, and to scan them at the entrance on the night. Each person gets one QR and a ticket gets in once, even with fifty phones scanning it at the same moment. React, TypeScript, Cloudflare Functions and Postgres on Supabase, with 687 automated tests.</li>
+          <!-- Source: the ordering repo's README (two modes, venue isolation, 210 Vitest + 47 Playwright cases) and its build/GATES.md deploy line of 2026-11-25. -->
+          <li><b>Ordering by QR for bars and restaurants</b> (Nov 2026). Built and deployed a system where a customer scans the QR on the table and orders from their own phone, with no app and no account. Staff work one live queue and the owner sees the day's sales. One deployment serves every venue and keeps each one's data separate. Same stack, 257 automated tests.</li>
+          <!-- Source: the agent repo's README (v1.0 shipped 2026-10-07, installed live 2026-10-08, stopped 2026-11-20); stack from its pyproject.toml; 96 requirements, 92 pass: its v1 build record. -->
+          <li><b>An AI operations agent</b> that ran every day for six weeks (Oct to Nov 2026). Each morning it read email, calendar, LinkedIn and the task board and posted a prioritized brief to Slack. Nothing went out without a human tapping approve. 92 of its 96 written requirements pass their acceptance tests. Python, Claude Agent SDK, Slack Bolt, the Gmail and Google Calendar APIs.</li>
           <!-- Source of the 3 hours: my own estimate, 2026-09-26, not measured. Source of the 498-question benchmark: public at github.com/pretending2bejhon/ulpia, 2026-08. -->
-          <li><b>The memory system</b> my agents and I work in every day · markdown, Python, an eval harness. Saves me about 3 hours a day of re-explaining context. Against RAG on 498 questions: organized files 78 per 100, flat folder 75, RAG 55. Published as an open spec (typed markdown, a placement algorithm, a nightly consolidation loop), MIT: <a href="https://github.com/pretending2bejhon/ulpia">github.com/pretending2bejhon/ulpia</a></li>
+          <li><b>A memory system for AI agents</b>, in daily use since Jul 2026. It scores 78 out of 100 on a 498-question benchmark where RAG scores 55, and saves me about 3 hours a day of re-explaining context to agents. Published as an open spec under MIT: <a href="https://github.com/pretending2bejhon/ulpia">github.com/pretending2bejhon/ulpia</a></li>
+          <!-- Source of the MCP server: 10-memory/working/2026-11-20_company-api-mcp-build__log.md (five read-only tools, 14 tests pass; not yet run against the real API). -->
           <!-- Source of the 1,751,328 figure: the row count of the company spine itself, one row per NIT, 2026-08. Stack: code/company-api/requirements.txt and deploy/ (Caddyfile, company-api.service). "Built and delivered": Jhon said 2026-11-06. -->
-          <li><b>Radar de Mercado</b>, a company data API, built and delivered to two sellers (Aug 2026) · Python, FastAPI, Postgres, Playwright, Caddy and systemd on Linux. Joined Colombia's mercantile registry, public contracting and open data into one record per company, 1,751,328 of them, one per NIT, so a seller could ask which accounts are active and why.</li>
+          <li><b>A company data API</b>, delivered to two sellers (Aug 2026). Joined Colombia's mercantile registry, public contracting and open data into one record for each of 1,751,328 companies, so a seller can ask which accounts are active and why. Python, FastAPI and Postgres on Linux, plus an MCP server so AI agents can query it.</li>
           <!-- Source: code/creator-desk/README.md, status 2026-10-23 (commit c6c2ea0, 250 tests passing, one adversarial review, tested live on a test bot). -->
-          <li><b>A creator chat desk</b> for a client (Oct 2026) · Python, Telegram Bot API. It chats with fans in the creator's voice and sells content for Telegram Stars; a person approves every message before it reaches a fan. 250 tests, one adversarial review, run live on a test bot.</li>
+          <li><b>A sales chat assistant for a content creator</b> (client, Oct 2026). It answers fans in the creator's voice and sells content on Telegram, and a person approves every message before it is sent. Python and the Telegram Bot API, with 250 automated tests.</li>
           <!-- Source: 10-memory/episodic/2026-09/2026-09-27_brainos-windows-codex-review-r2__report.md; suite 117/117 and end-to-end 33/33 at origin/windows dcd4c7d, 2026-10-02. -->
-          <li><b>BrainOS on Windows</b>, for a client team (Sep–Oct 2026) · Python, PowerShell, Claude Code hooks. Ported their macOS agent harness (persistent Claude Code sessions, a dashboard, a shared plan convention) to Windows: path handling, guardrail hooks, the installer. 117 tests and a 33-step end-to-end run pass, after two review rounds by a second model.</li>
+          <li><b>A Windows port of a client team's agent tooling</b> (Sep to Oct 2026). Their setup for running AI coding agents only worked on macOS. I ported it to Windows, including path handling, safety hooks and the installer, so the whole team could use it. 117 tests and a 33-step end-to-end run pass. Python and PowerShell.</li>
           <!-- Source of both results: my own outreach ledger, 2026-08 and 2026-09; the twenty, fifteen, six and five are the buyer's own count, reported by him. -->
-          <li><b>Outreach that books meetings.</b> One LinkedIn message to a university clinic's head of technology, and he booked the call himself. A fintech CEO wrote to twenty companies from my research: fifteen had a channel, six replied, five meetings.</li>
-          <li>Led (Sep 2026) the proposal for <b>an inventory agent</b> for a Colombian pharmacy retailer: inventory questions answered from a spreadsheet, in Slack, for the whole team.</li>
+          <li><b>Outbound that books meetings.</b> One cold LinkedIn message to a university clinic's head of technology, and he booked the call himself. A fintech CEO wrote to twenty companies from my research and got five meetings.</li>
           <!-- Sources: code/hush/README.md (Phaser 4, Strudel, TypeScript); jhonalbert.com/memory/ live 2026-11-06; the site's build pipeline, code/site-visual/tools/build-site.mjs and tools/gates.py; code/call-recorder/call_recorder/transcribe.py. -->
-          <li><b>Also shipped.</b> This site's 3D layer with frame-rate and size gates (three.js, esbuild) · The Hush, a browser game (TypeScript, Phaser 4, Strudel) at <a href="https://jhonalbert.com/hush/">jhonalbert.com/hush</a> · Vault City, the memory system as a 3D night city at <a href="https://jhonalbert.com/memory/">jhonalbert.com/memory</a> · a browser CLI my agents read the web through (Playwright, reads only) · a call recorder with local transcripts (faster-whisper).</li>
+          <li><b>Also shipped.</b> A browser game in TypeScript, playable at <a href="https://jhonalbert.com/hush/">jhonalbert.com/hush</a> · a 3D map of the memory system in three.js at <a href="https://jhonalbert.com/memory/">jhonalbert.com/memory</a> · a command-line browser that lets AI agents read the web (Playwright) · a call recorder that transcribes on the laptop, with no cloud service.</li>
         </ul>
       </article>
 
@@ -228,12 +232,14 @@
 
     <section aria-label="Skills">
       <h2>Skills</h2>
-      <p class="skill-line"><b>Engineering.</b> Python · TypeScript · SQL · FastAPI · Postgres · Playwright · Linux deploys with Caddy and systemd · three.js and Phaser on the web · Git and GitHub · PowerShell · Bash</p>
+      <p class="skill-line"><b>Engineering.</b> Python · TypeScript · React · Node.js · SQL: Postgres, plpgsql, migrations, row-level security · FastAPI · Supabase · Cloudflare Pages and Functions · Vitest and Playwright · Linux deploys with Caddy and systemd · three.js · Git and GitHub · PowerShell · Bash</p>
+      <!-- Source: each integration is named in its Experience bullet above; Supabase sign-in and the Wompi gateway are in the ticketing repo's README; datos.gov.co is the public contracting data behind the company data API. -->
+      <p class="skill-line"><b>Third-party API integration.</b> Slack (Bolt) · Gmail and Google Calendar · Telegram Bot API · Anthropic API · Supabase (PostgREST and auth) · Wompi payments · Colombia's open-data API (datos.gov.co) · MCP servers</p>
       <p class="skill-line"><b>AI &amp; agents.</b> Claude Agent SDK · Claude Code (subagents, hooks, skills, MCP servers) · Codex · Slack and Telegram bots · context engineering · evals against RAG baselines · prompt-injection hardening · offline local AI: Ollama, Whisper, Kokoro TTS, Stable Diffusion on OpenVINO</p>
       <p class="skill-line"><b>Data.</b> Public-record pipelines · pandas · scikit-learn · grid-search tuning</p>
       <p class="skill-line"><b>Automation &amp; tools.</b> n8n · Airtable · Obsidian · Slack · Google Workspace</p>
       <p class="skill-line"><b>Delivery inside the client's operation.</b> Technical discovery · architecture diagnostics on live stacks · embedded build · 1:1 enablement · handover</p>
-      <p class="skill-line"><b>Sales, copy &amp; RevOps.</b> Direct-response copy, research first · AIDA, PAS · cold outreach systems · objection handling · closing · multichannel cadences · CRM design · computed pipelines · lead scoring and enrichment · Sales Navigator · Instantly · Apollo · Ley 2300, Ley 1581, CAN-SPAM, TCPA</p>
+      <p class="skill-line"><b>Sales &amp; RevOps.</b> Discovery calls · objection handling · closing · research-first outbound · CRM design · computed pipelines · lead scoring and enrichment · Ley 2300, Ley 1581, CAN-SPAM, TCPA</p>
       <p class="skill-line"><b>Client stacks serviced.</b> n8n Enterprise · Claude Enterprise · Gemini on Google Workspace · Databricks · Oracle Retail RMS v16</p>
     </section>
 
